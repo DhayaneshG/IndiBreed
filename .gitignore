@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+.env
+
+*.h5
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+datasets/
+dataset/
+
+*.zip
+*.rar

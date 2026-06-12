@@ -1,0 +1,161 @@
+/* BPApage.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+.bpa-page {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 60px;
+    background-color: #004080;
+    color: white;
+    padding: 20px 10px;
+    transition: width 0.3s;
+    overflow: hidden;
+}
+
+.sidebar.open {
+    width: 200px;
+}
+
+.sidebar .menu-header {
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.sidebar .menu-items button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.sidebar .menu-items button:hover {
+    background-color: #0066cc;
+}
+
+/* Main content */
+.main-content {
+    flex: 1;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #004080; /* This line sets the background color */
+    color: rgb(54, 53, 124);
+    padding: 15px 30px;
+}
+
+
+.header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.header .right-logo {
+    font-size: 1rem;
+}
+
+/* Container for the registration form */
+.container {
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #004080;
+}
+
+.animal-form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.animal-form .form-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.animal-form input[type="text"],
+.animal-form select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.required {
+    color: red;
+}
+
+.helper-link-text {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 0.9rem;
+    color: #004080;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.helper-link-text:hover {
+    color: #0066cc;
+}
+
+.image-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.image-buttons button {
+    padding: 10px 15px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.image-buttons button:hover {
+    background-color: #0066cc;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #00a651;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #008040;
+}

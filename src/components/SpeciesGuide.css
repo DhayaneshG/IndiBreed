@@ -1,0 +1,131 @@
+/* ===== Container ===== */
+.species-guide {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    background-color: #f0f4f8;
+    color: #333;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+/* ===== Search Box ===== */
+.search-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-container input {
+    width: 80%;
+    max-width: 500px;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-container input:focus {
+    border-color: #4CAF50;
+}
+
+/* ===== Species Grid ===== */
+.species-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+.species-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    border-left: 5px solid #4CAF50;
+    cursor: pointer;
+}
+
+.species-card:hover {
+    transform: translateY(-5px);
+}
+
+.species-card h2 {
+    margin-top: 0;
+    color: #1a5319;
+}
+
+/* ===== Detailed Card ===== */
+.detailed-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    padding: 20px;
+}
+
+.breed-image {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.add-button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.add-button:hover {
+    background-color: #0066cc;
+}
+
+/* ===== X Button (Top-Right) ===== */
+.go-home-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #004080; /* dark blue */
+    color: white;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s, transform 0.2s;
+    z-index: 1000;
+}
+
+.go-home-button:hover {
+    background-color: #0066cc;
+    transform: scale(1.1);
+}
+
+/* ===== Main Content ===== */
+.main-content {
+    flex: 1;
+    margin-left: 0;
+    transition: margin-left 0.3s ease;
+}
+
+/* ===== No Results ===== */
+.no-results {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 1.2rem;
+    color: #888;
+}
